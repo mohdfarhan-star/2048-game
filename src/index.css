@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom animations for tiles */
+@layer utilities {
+  .tile-appear {
+    animation: appear 0.2s ease-in-out;
+  }
+  
+  .tile-pop {
+    animation: pop 0.2s ease-in-out;
+  }
+}
